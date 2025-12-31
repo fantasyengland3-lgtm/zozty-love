@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zozty ❤ 24/3</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+    body {
+      height: 100vh;
+      background: linear-gradient(135deg, #ff5f9e, #ff8fc7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      color: #fff;
+    }
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      z-index: 10;
+      cursor: pointer;
+      text-align: center;
+      padding: 20px;
+    }
+    .overlay h1 {
+      font-size: 2rem;
+      animation: pulse 1.5s infinite;
+    }
+    .container {
+      text-align: center;
+      animation: fadeIn 2s ease;
+    }
+    h1 { font-size: 3rem; letter-spacing: 2px; }
+    h2 { margin-top: 10px; font-size: 1.5rem; opacity: 0.9; }
+    .code {
+      margin-top: 20px;
+      font-size: 2.2rem;
+      font-weight: bold;
+      border: 2px solid #fff;
+      padding: 10px 25px;
+      border-radius: 50px;
+      display: inline-block;
+      animation: pulse 1.5s infinite;
+    }
+    .lang { margin-top: 15px; font-size: 1rem; opacity: 0.85; }
+    audio { display: none; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="overlay" id="overlay">
+    <h1>اضغط على الشاشة ❤<br>Tap to Start</h1>
+  </div>
+
+  <div class="container">
+    <h1>Zozty</h1>
+    <h2>Always & Forever</h2>
+    <div class="code">24 / 3</div>
+    <div class="lang">معاك للأبد ❤ | With you forever</div>
+  </div>
+
+  <audio id="music" loop>
+    <source src="_romance _foryou _fypシ _tiktok _website(MP3).mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const overlay = document.getElementById('overlay');
+    const music = document.getElementById('music');
+
+    overlay.addEventListener('click', () => {
+      music.play();
+      overlay.style.display = 'none';
+    });
+  </script>
+
+</body>
+</html>
